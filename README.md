@@ -31,6 +31,10 @@ To run the format comparison directly, `python3 format_compare.py` uses
 report pages: `report/visual_report_naive.png` and
 `report/visual_report_linear.png`.
 
+To open the HTML report as a local website, run `npx serve .` from this folder
+and visit `http://localhost:3000/`. The root `index.html` redirects to
+`report/report.html`.
+
 Windows without `make`: use Git Bash / WSL, or run the `python ...` lines from
 the `Makefile` directly.
 

@@ -1,3 +1,5 @@
 __pycache__/
 _tmp_selftest.*
 *.pyc
+.venv/
+.DS_Store
